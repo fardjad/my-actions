@@ -14,7 +14,7 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "ejs": "^7.0.2",
-    "glob": "^14.0.6",
+    "glob": "^14.0.7",
     "husky": "^9.1.7",
     "nodemon": "^3.1.14",
     "prettier": "^3.10.1",
