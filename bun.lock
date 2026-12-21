@@ -10,7 +10,7 @@
         "glob": "^15.0.3",
         "husky": "^9.1.7",
         "nodemon": "^3.1.14",
-        "prettier": "^3.10.2",
+        "prettier": "^3.10.3",
         "yaml": "^2.9.1",
       },
     },
@@ -66,11 +66,11 @@
 
     "normalize-path": ["normalize-path@3.0.0", "", {}, "sha512-6eZs5Ls3WtCisHWp9S2GUy8dqkpGi4BVSz3GaqiE6ezub0512ESztXUwUB6C6IKbQkY2Pnb/mD4WYojCRwcwLA=="],
 
-    "path-scurry": ["path-scurry@4.1.1", "", {}, "sha512-OUNyapo6VSWqXnt5z4+jhcd6/f8wYPXsxSPPkZXCI6fNHj+2AQk4wmc1KzDMVTKdSMNFjUbTOQGam3WNMIQ+LQ=="],
+    "path-scurry": ["path-scurry@4.1.2", "", {}, "sha512-oq4e9nNEdqaaFQVKfx2agcXj8kQbUq0R3dHXYuI5vOUfDKgCamsNKqvpeEaCTJa2MkYSvsfH9s2RH0CSIzoBug=="],
 
     "picomatch": ["picomatch@2.3.2", "", {}, "sha512-V7+vQEJ06Z+c5tSye8S+nHUfI51xoXIXjHQ99cQtKUkQqqO1kO/KCJUfZXuB47h/YBlDhah2H3hdUGXn8ie0oA=="],
 
-    "prettier": ["prettier@3.10.2", "", { "bin": { "prettier": "bin/prettier.cjs" } }, "sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ=="],
+    "prettier": ["prettier@3.10.3", "", { "bin": { "prettier": "bin/prettier.cjs" } }, "sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA=="],
 
     "pstree.remy": ["pstree.remy@1.1.8", "", {}, "sha512-77DZwxQmxKnu3aR542U+X8FypNzbfJ+C5XQDk3uWjWxn6151aIMGthWYRXTqT1E5oJvg+ljaa2OJi+VfvCOQ8w=="],
 
